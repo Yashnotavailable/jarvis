@@ -63,3 +63,7 @@ It takes about 30 seconds and needs ffmpeg (`brew install ffmpeg`). It opens a s
 
 `build/Jarvis.app/Contents/MacOS/Jarvis --simulate speech.wav 30` listens to a file for 30 seconds, speaks silently and
 only describes most actions. `JARVIS_CLAUDE` points to a stand-in for `claude`; `JARVIS_TRACE=1` logs raw recognition.
+
+## License
+
+[MIT](LICENSE)
